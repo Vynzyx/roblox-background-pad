@@ -1,4 +1,10 @@
-# Background Pad
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/banner-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Background Pad">
+</picture>
 
 Keeps a controller driving Roblox on macOS while another app has focus. Roblox.app is not patched on disk; a small library is loaded only into sessions started through the launcher.
 
@@ -44,7 +50,7 @@ Only the code signature of `RobloxPlayer` is replaced; no game files or Lua are 
 
 ## Updates
 
-A Roblox update replaces the binary and its signature, so the launcher re-signs on the next start. Pre-approving the app in App Management keeps that silent. Executor patches such as MacSploit are unaffected; the launcher preserves their load commands.
+A Roblox update replaces the binary and its signature, so the launcher re-signs on the next start. Pre-approving the app in App Management keeps that silent.
 
 ## Limitations
 
